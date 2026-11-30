@@ -1,5 +1,6 @@
 # JS-Proyecto--Buscaminas
 https://alexgh1975-cmyk.github.io/JS-Proyecto--Buscaminas/
+
 JS​ Proyecto -Buscaminas
 Juego de Buscaminas (Minesweeper)
 Objetivo del ejercicio:
